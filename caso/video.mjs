@@ -1,0 +1,5 @@
+import{abre,w}from'./cdp.mjs';import{spawn,execSync}from'node:child_process';import fs from'node:fs';const v=process.argv[2],{cmd,ev,fin,url,tam,ir,foto}=await abre(+process.argv[3],'.');
+const espera=async()=>{for(let i=0;i<100&&!await ev('!!window.R');i++)await w(80)};
+if(v=='p'){await tam(1616,1264,1,false);await ir(url+'caso/portada.html');await espera();await foto('caso/salida/portada.jpg');fin(0)}
+await tam(1400,1050,1,false);await ir(url+'caso/anim.html?v='+v);await espera();const N=await ev('window.N'),ff=execSync('python -c "import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())"').toString().trim(),f=spawn(ff,['-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-r','30','-i','-','-c:v','libx264','-crf','17','-preset','fast','-pix_fmt','yuv420p','-movflags','+faststart',`caso/salida/daywear-video-${v}.mp4`],{stdio:['pipe','inherit','inherit']});
+for(let n=0;n<N;n++){await ev(`fr(${n})`);const s=await cmd('Page.captureScreenshot',{format:'jpeg',quality:95});if(!f.stdin.write(Buffer.from(s.data,'base64')))await new Promise(r=>f.stdin.once('drain',r))}f.stdin.end();await new Promise(r=>f.on('close',r));console.log('video',v,N);fin(0);

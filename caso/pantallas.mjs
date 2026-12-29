@@ -1,0 +1,10 @@
+import{abre,w}from'./cdp.mjs';import{tr}from'../herramientas/tr.mjs';const{ev,cmd,fin,url,tam,ir,foto}=await abre(9810,'dist');
+const set=o=>ev(`localStorage.daywear=JSON.stringify({...JSON.parse(localStorage.daywear||'{}'),...${JSON.stringify(o)}})`),T=async(o)=>{await set(o);await ir(url)},
+clic=async t=>{t=tr(t);if(!await ev(`(()=>{const v=[...document.querySelectorAll('dialog[open]')].pop()||document,b=[...v.querySelectorAll('button,label,a')].find(b=>!b.closest('[inert]')&&((b.getAttribute('aria-label')||'')+b.textContent).includes(${JSON.stringify(t)}));b?.click();return!!b})()`))console.log('NO',t);await w(500)},f=n=>foto(`caso/p/${n}.jpg`),post=(d,i)=>({posts:{[d]:{tipo:'foto',demo:i,muro:true}}});
+await tam(390,844);await ir(url);const B={onb:true,idioma:'en',modo:'dia',voto:{},comodin:2,tapado:{},posts:{},hora:0,dia:'pulpo'};
+await T(B);await f('hoy');await clic('Parche');await f('tapado');
+await T({...B,dia:'pulpo',hora:1});await clic('Arrancar');await w(700);await f('manana');
+await T({...B,hora:1,...post('pulpo','p8')});await f('hoy-subida');await clic('Parche');await f('parche');await clic('Votar');await ev(`document.querySelectorAll('.fotos article')[1].scrollIntoView()`);await w(300);await f('voto');await clic('Muro');await f('muro');await ev(`document.querySelector('.lado').scrollTo(0,520)`);await w(200);await f('muro2');await clic('Días');await f('dias');await clic('Usar uno');await f('dias2');await clic('Hacer el almanaque');await w(1200);await f('almanaque');
+await T({...B,hora:2,...post('pulpo','p8')});await clic('Ver el reel');await w(700);await clic('Pausar');await f('reel1');await clic('Siguiente');await f('reel2');await clic('Siguiente');await f('reel3');for(let i=0;i<4;i++)await clic('Siguiente');await f('gana');
+for(const d of['pulpo','cafe','nave','luna'])for(const m of['dia','noche']){await T({...B,dia:d,modo:m});await f(`${d}-${m}`)}
+await tam(1440,900,2,false);await T({...B,hora:1,dia:'cafe',...post('cafe','c6')});await clic('Muro');await f('pc-cafe');await T({...B,dia:'luna',modo:'noche',hora:1,...post('luna','l3')});await clic('Días');await f('pc-luna');console.log('listo');fin(0);

@@ -1,0 +1,4 @@
+// Entra a la app publicada con un navegador limpio, en inglés y en español
+import{abre,w}from'../caso/cdp.mjs';const{ev,cmd,fin,tam,ir}=await abre(9870,'dist',50000),U='https://daywear-app.vercel.app/';await tam(390,844,1);
+for(const[l,a,z]of[['en-US','Next','Start'],['es-CO','Siguiente','Empezar']]){await cmd('Emulation.setUserAgentOverride',{userAgent:'Mozilla/5.0 Chrome/140',acceptLanguage:l});await ir(U);await ev('localStorage.clear()');await ir(U);await w(600);const o=[l,await ev('document.documentElement.lang+" "+!!document.querySelector(".entrada")')];
+for(const t of[a,a,z]){o.push(t+' '+await ev(`(()=>{const b=[...document.querySelectorAll('button')].find(b=>!b.closest('[inert]')&&b.textContent.trim()=='${t}');b?.click();return!!b})()`));await w(900)}o.push(await ev('document.querySelector("h1")?.textContent+" / app "+!!document.querySelector(".app")'));console.log(o.join(' | '))}fin(0);

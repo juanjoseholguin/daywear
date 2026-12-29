@@ -1,0 +1,7 @@
+node_modules
+dist
+rutas
+capturas
+caso/salida/_*
+.vercel
+.env*
