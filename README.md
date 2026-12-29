@@ -2,7 +2,7 @@
 
 A daily photo app where the theme comes from the real calendar of themed days. The date on the page wears the costume, and your group answers with one photo or video.
 
-[Live app](https://daywear-app.vercel.app) and [case study on Behance](https://www.behance.net/gallery/260633065)
+[Live app](https://daywear-app.vercel.app) and [case study on Behance](https://www.behance.net/gallery/260633065/Daywear)
 
 ![Daywear cover: the number 8 dressed as an octopus](caso/salida/portada.jpg)
 
