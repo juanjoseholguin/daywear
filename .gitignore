@@ -1,0 +1,6 @@
+node_modules
+dist
+rutas/salida/*.mp4
+capturas
+caso/salida/_*
+.vercel
