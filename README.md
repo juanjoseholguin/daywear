@@ -2,7 +2,7 @@
 
 A daily photo app where the theme comes from the real calendar of themed days. The date on the page wears the costume, and your group answers with one photo or video.
 
-[Open the app](https://daywear-app.vercel.app) or read the [case study on Behance](https://www.behance.net/gallery/260633065)
+[Live app](https://daywear-app.vercel.app) and [case study on Behance](https://www.behance.net/gallery/260633065)
 
 ![Daywear cover: the number 8 dressed as an octopus](caso/salida/portada.jpg)
 
@@ -33,4 +33,4 @@ npm run build
 
 React, Vite, IndexedDB, MediaRecorder and Web Audio. Texts are in `src/textos`. Typeface: Truculenta (SIL Open Font License).
 
-Design and code by Juan José Holguín. Built with AI-assisted development.
+Design and code by Juan José Holguín.

@@ -4,7 +4,7 @@ App de una foto o video al día. El tema sale de un día temático real y **el n
 
 ## Nombre
 **Daywear**: lo que se pone el día. Revisado el 29 dic 2026 en App Store (us, co, es, gb) y en búsqueda web: no salió una app con ese nombre. No es una búsqueda de marca registrada.
-Descartados: Toma y Fechoría (no le gustaron), Hojita (existe hojita.app), Comparsa (hay varias), Antifaz (existe antifaz.app).
+Descartados: Toma, Fechoría, Hojita (existe hojita.app), Comparsa (hay varias), Antifaz (existe antifaz.app).
 
 ## Rutas comparadas
 1. **El número se disfraza (elegida).** Cambia por completo cada día y sigue siendo la misma app: siempre es un almanaque.
